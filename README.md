@@ -1,3 +1,6 @@
-# aoc-2021
+# Advent of Code
 
-this repo is my track on this years advent of code
+My Advent of Code solutions, organized by year.
+
+- [2021](2021/) — JavaScript
+- [2026](2026/) — Clojure
