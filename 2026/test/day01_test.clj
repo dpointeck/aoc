@@ -3,5 +3,5 @@
             [day01 :as day01]))
 
 (deftest parse-input-test
-  (is (= ["hello" "world"]
-         (day01/parse-input "hello\nworld\n"))))
+  (is (= [57 57 55]
+         (day01/parse-input "57\n57\n55\n"))))

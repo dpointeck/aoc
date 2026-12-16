@@ -1,5 +1,4 @@
 .cpcache/
 .clj-kondo/.cache/
 .lsp/.cache/
-resources/inputs/*
-!resources/inputs/.gitkeep
+resources/*.txt

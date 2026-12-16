@@ -8,14 +8,14 @@ Run commands from this directory.
 clj
 ```
 
-Save your personal puzzle input as `resources/inputs/day01.txt` (ignored by Git).
+Save your personal puzzle input as `resources/day01.txt` (ignored by Git).
 
 ```clojure
 (require '[day01 :as day01]
          '[clojure.java.io :as io])
 
 (def input
-  (-> (io/resource "inputs/day01.txt")
+  (-> (io/resource "day01.txt")
       slurp
       day01/parse-input))
 

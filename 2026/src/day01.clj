@@ -1,13 +1,25 @@
 (ns day01
-  (:require [clojure.string :as str]))
+  (:require [clojure.java.io :as io]
+            [clojure.string :as str]))
 
 (defn parse-input [input]
-  (str/split-lines input))
+  (mapv parse-long (str/split-lines input)))
 
-(defn part1 [data]
-  ;; TODO: Solve part 1.
-  nil)
+(def input
+  (slurp (io/resource "day01.txt")))
 
-(defn part2 [data]
-  ;; TODO: Solve part 2.
-  nil)
+(println
+ (->> (parse-input input)
+      frequencies
+      (sort-by val >)
+      (take 3)
+      (map key)
+      (apply *)))
+
+(println
+ (->> (parse-input input)
+      frequencies
+      (sort-by val <)
+      (take 3)
+      (map key)
+      (apply *)))
