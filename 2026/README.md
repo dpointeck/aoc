@@ -1,42 +1,28 @@
-# Advent of Code 2026 — Clojure
+# Advent of Code 2026 — Kotlin
 
-Run commands from this directory.
+Run commands from this directory. The Gradle wrapper downloads Gradle and
+Kotlin; you only need a JDK 21.
 
-## REPL
+## Run a day
+
+Save your personal puzzle input as `src/main/resources/day01.txt` (ignored by Git).
 
 ```sh
-clj
-```
-
-Save your personal puzzle input as `resources/day01.txt` (ignored by Git).
-
-```clojure
-(require '[day01 :as day01]
-         '[clojure.java.io :as io])
-
-(def input
-  (-> (io/resource "day01.txt")
-      slurp
-      day01/parse-input))
-
-(day01/part1 input)
-(day01/part2 input)
-
-;; Reload after editing the solution:
-(require 'day01 :reload)
+./gradlew run            # day 01
+./gradlew run -Pday=02   # any other day
 ```
 
 ## Tests
 
 ```sh
-clojure -M:test
+./gradlew test
 ```
 
-For a REPL with test namespaces available:
+## Adding a day
 
-```sh
-clj -A:test
-```
+Create `src/main/kotlin/day02/Day02.kt` in `package day02` with a top-level
+`main`, and its tests in `src/test/kotlin/day02/Day02Test.kt`. Read input with
+`aoc.readInput("day02.txt")`. Gradle finds new tests on its own.
 
-Add each new day as `src/day02.clj` and `test/day02_test.clj`, and register
-its test namespace in `test/test_runner.clj`.
+In IntelliJ IDEA, open this directory as a Gradle project; the gutter icons
+next to `main` and each test run them directly.

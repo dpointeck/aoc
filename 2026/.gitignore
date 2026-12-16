@@ -1,4 +1,5 @@
-.cpcache/
-.clj-kondo/.cache/
-.lsp/.cache/
-resources/*.txt
+.gradle/
+.kotlin/
+build/
+.idea/
+src/main/resources/*.txt
