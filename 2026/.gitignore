@@ -2,4 +2,4 @@
 .kotlin/
 build/
 .idea/
-src/main/resources/*.txt
+
